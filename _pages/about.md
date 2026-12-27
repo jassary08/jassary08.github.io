@@ -1,74 +1,77 @@
 ---
+layout: studio
 permalink: /
-title: ""
-excerpt: ""
-author_profile: true
-redirect_from: 
+excerpt: Jinyu Tian (田晋宇) works on Work Agent research and Nex N3 post-training at Fudan University and Shanghai Innovation Institute.
+redirect_from:
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
+<h2 id="about-me">About me</h2>
 
-<span class='anchor' id='about-me'></span>
+I’m Jinyu Tian (田晋宇), a PhD student at [Fudan University’s College of Computer Science and Artificial Intelligence](https://ai.fudan.edu.cn/) (复旦大学计算与智能创新学院), advised by [Prof. Xipeng Qiu (邱锡鹏)](https://xpqiu.github.io/). At [Shanghai Innovation Institute (上海创智学院)](https://www.sii.edu.cn/), I’ve worked with [Prof. Jinlan Fu (傅金兰)](https://jinlanfu.github.io/) as a visiting student.
 
-I am Jinyu Tian (田晋宇), a final-year undergraduate student at the College of Cryptology and Cyber Science, **Nankai University** ([南开大学密码与网络空间安全学院](https://cyber.nankai.edu.cn/)), supervised by Prof. Xiang Li ([李翔](https://implus.github.io/)). 
+I completed my undergraduate studies at [Nankai University’s College of Cryptology and Cyber Science](https://cyber.nankai.edu.cn/) (南开大学密码与网络空间安全学院), supervised by [Prof. Xiang Li (李翔)](https://implus.github.io/). My **AI4Researchers** work explored how language models can estimate paper quality and predict research impact.
 
-Currently, I am a visiting student at the **Shanghai Innovation Institute** ([上海创智学院](https://www.sii.edu.cn/)), mentored by Prof. Jinlan Fu ([傅金兰](https://jinlanfu.github.io/)). Starting in Fall 2026, I will pursue my Ph.D. degree at the College of Computer Science and Artificial Intelligence, **Fudan University** ([复旦大学计算与智能创新学院](https://ai.fudan.edu.cn/)), under the supervision of Prof. Xipeng Qiu ([邱锡鹏](https://xpqiu.github.io/)).
+My current focus is **Work Agent**. I’m also interested in LLM agents and reinforcement learning.
 
-During my undergraduate studies, my research primarily focused on AI4Researchers, aiming to empower the scientific community with intelligent tools. This line of research has led to papers accepted by top-tier conferences, including ICLR 2026 and AAAI 2025. My current research interests have evolved towards **Multimodal Understanding and Generation**, with the goal of building more versatile and creative AI systems.
+<h2 id="-news">News</h2>
 
-**Interests**: Unified Multimodal Models, LLM Agent, RL.
+<ul class="timeline">
+  <li>
+    <time datetime="2026-12-12">2026.12.12</time>
+    <div>Our team at Shanghai Innovation Institute released <a href="https://nex.sii.edu.cn/"><strong>Nex N3-Flash-Preview</strong></a>. During post-training, I worked on improving the model’s Co-Work capabilities. At launch, the model scored <strong>30.32</strong> on the Artificial Analysis Intelligence Index (v5.0.2), ahead of GLM-5.3 Flash (28) and Mistral Large 4 (26).</div>
+  </li>
+  <li><time datetime="2026-01">2026.01</time><div>Our paper <a href="https://arxiv.org/abs/2509.25179">NAIPv2</a> was accepted at <strong>ICLR 2026</strong>.</div></li>
+  <li><time datetime="2025-09">2025.09</time><div>I was admitted to the PhD program at <strong>Fudan University</strong> under the supervision of <a href="https://xpqiu.github.io/">Prof. Xipeng Qiu</a>.</div></li>
+  <li><time datetime="2024-12">2024.12</time><div>Our paper <a href="https://arxiv.org/abs/2408.03934">NAIPv1</a> was accepted at <strong>AAAI 2025</strong>.</div></li>
+</ul>
 
+<h2 id="projects">Projects</h2>
 
-# 🔥 News
-- *2026.01*: &nbsp;🎉🎉 Our paper [NAIPv2](https://arxiv.org/abs/2509.25179) has been accepted by **ICLR 2026**!
-- *2025.09*: &nbsp;🎉🎉 I am honored to be admitted to **Fudan University** to pursue my Ph.D. degree under the supervision of Prof. [Xipeng Qiu](https://xpqiu.github.io/)!
-- *2024.12*: &nbsp;🎉🎉 Our paper [NAIPv1](https://arxiv.org/abs/2408.03934) has been accepted by **AAAI 2025**!
-
-# 📝 Publications 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/NAIPv2.png' alt="NAIPv2" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[NAIPv2: Debiased Pairwise Learning for Efficient Paper Quality Estimation](https://arxiv.org/abs/2509.25179)
-
-Penghai Zhao, **Jinyu Tian**, Qinghua Xing, Xin Zhang, Zheng Li, Jianjun Qian, Ming-Ming Cheng, Xiang Li
-
-<span style="color: red;">ICLR 2026 (CCF-A)</span>
-
-[**Paper**](https://arxiv.org/abs/2509.25179) <strong>|</strong> [**Code**](https://github.com/ssocean/NAIP) <img src="https://img.shields.io/github/stars/ssocean/NAIP?style=social&label=Stars" alt="GitHub Stars">
-
-</div>
+<div class="experience">
+  <div class="period">Sep 2026 – Present</div>
+  <div>
+    <h3><a href="https://nex.sii.edu.cn/">Nex N3</a> · Post-training</h3>
+    <p class="affiliation">Shanghai Innovation Institute</p>
+    <p>I work on post-training Nex N3 to improve its <strong>Co-Work</strong> capabilities, helping the model collaborate with people on tasks across applications.</p>
+  </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2025</div><img src='images/NAIPv1.png' alt="NAIP" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+<h2 id="-publications">Publications</h2>
 
-[From Words to Worth: Newborn Article Impact Prediction with LLM](https://arxiv.org/abs/2408.03934)
+{% for paper in site.data.publications %}
+<article class="publication">
+  <a class="figure" href="{{ paper.image | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size {{ paper.id }} figure">
+    <img src="{{ paper.image | relative_url }}" width="{{ paper.width }}" height="{{ paper.height }}" alt="{{ paper.alt }}">
+  </a>
+  <div>
+    <div class="venue">{{ paper.venue }} · CCF-A</div>
+    <h3><a href="{{ paper.url }}">{{ paper.title }}</a></h3>
+    <p class="authors">{{ paper.authors | replace: "Jinyu Tian", "<strong>Jinyu Tian</strong>" }}</p>
+    <div class="resources">
+      <a href="{{ paper.url }}">Paper ↗</a>
+      <a href="{{ paper.code }}">Code ↗</a>
+      <a href="{{ paper.code }}/stargazers"><img loading="lazy" src="https://img.shields.io/github/stars/ssocean/NAIP?style=social&amp;label=Stars" alt="GitHub stars"></a>
+    </div>
+  </div>
+</article>
+{% endfor %}
 
-Penghai Zhao, Qinghua Xing, Kairan Dou, **Jinyu Tian**, Ying Tai, Jian Yang, Ming-Ming Cheng, Xiang Li
+<h2 id="-educations">Education</h2>
 
-<span style="color: red;">AAAI 2025 (CCF-A)</span>
-
-[**Paper**](https://arxiv.org/abs/2408.03934) <strong>|</strong> [**Code**](https://github.com/ssocean/NAIP) <img src="https://img.shields.io/github/stars/ssocean/NAIP?style=social&label=Stars" alt="GitHub Stars">
-
+<div class="experience">
+  <div class="period">Sep 2026 – Present</div>
+  <div><h3>Fudan University / Shanghai Innovation Institute</h3><p>PhD student, College of Computer Science and Artificial Intelligence</p></div>
 </div>
+<div class="experience">
+  <div class="period">Sep 2022 – Jun 2026</div>
+  <div><h3>Nankai University</h3><p>Undergraduate student, College of Cryptology and Cyber Science</p></div>
 </div>
 
-<!-- # 🎖 Honors and Awards -->
+<h2 id="-internships">Internships</h2>
 
-
-# 📖 Educations
-
-- *2026.09 - Present (Incoming)*: Ph.D. Student, College of Computer Science and Artificial Intelligence, **Fudan University**/**Shanghai Innovation Institute**.
-
-- *2022.09 - 2026.06*: Undergraduate Student, College of Cryptology and Cyber Science, **Nankai University**.
-
-# 💻 Internships
-
-- *2025.10 - Present*: Visiting Student, **Shanghai Innovation Institute**.
+<div class="experience">
+  <div class="period">Oct 2025 – Present</div>
+  <div><h3>Shanghai Innovation Institute</h3><p>Visiting student, mentored by <a href="https://jinlanfu.github.io/">Prof. Jinlan Fu</a></p></div>
+</div>

@@ -1,0 +1,20 @@
+- id: NAIPv2
+  venue: ICLR 2026
+  title: "NAIPv2: Debiased Pairwise Learning for Efficient Paper Quality Estimation"
+  authors: Penghai Zhao, Jinyu Tian, Qinghua Xing, Xin Zhang, Zheng Li, Jianjun Qian, Ming-Ming Cheng, Xiang Li
+  url: https://arxiv.org/abs/2509.25179
+  code: https://github.com/ssocean/NAIP
+  image: /images/NAIPv2.png
+  width: 1558
+  height: 712
+  alt: NAIPv2 overview of debiased pairwise learning for paper quality estimation
+- id: NAIPv1
+  venue: AAAI 2025
+  title: "From Words to Worth: Newborn Article Impact Prediction with LLM"
+  authors: Penghai Zhao, Qinghua Xing, Kairan Dou, Jinyu Tian, Ying Tai, Jian Yang, Ming-Ming Cheng, Xiang Li
+  url: https://arxiv.org/abs/2408.03934
+  code: https://github.com/ssocean/NAIP
+  image: /images/NAIPv1.png
+  width: 751
+  height: 477
+  alt: NAIP framework for predicting the impact of newly published papers
